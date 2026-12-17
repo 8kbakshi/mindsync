@@ -1,0 +1,97 @@
+:root {
+  /* Vibrant Pinterest-Coded Pastel Palette */
+  --bg-canvas: #FFFBF5;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F6EFE7;
+  --bg-hover: #EDE2D5;
+
+  --ink-primary: #1B1E24;
+  --ink-secondary: #535A66;
+  --ink-muted: #888F9A;
+
+  --border-subtle: #EAE0D5;
+  --border-strong: #D6C7B7;
+
+  /* Vibrant Pastel Pops */
+  --matcha-bg: #FFF0B8;
+  --matcha-ink: #7A5600;
+  --matcha-solid: #D9940B;
+  --matcha-solid-hover: #B87D00;
+
+  --wisteria-bg: #EAE4FF;
+  --wisteria-ink: #5240A8;
+  --wisteria-solid: #6C5CE7;
+  --wisteria-solid-hover: #5849C7;
+
+  --tangerine-bg: #FFE3D8;
+  --tangerine-ink: #C5482B;
+  --tangerine-solid: #F26B4B;
+
+  --marigold-bg: #FFF1C6;
+  --marigold-ink: #99640C;
+  --marigold-solid: #E9A825;
+
+  --sky-bg: #DCF0FF;
+  --sky-ink: #1D629C;
+  --sky-solid: #2E86DE;
+
+  --berry-bg: #FFE0EC;
+  --berry-ink: #B3345F;
+  --berry-solid: #DF5282;
+
+  --shadow-card: 0 2px 6px rgba(27, 30, 36, 0.04), 0 12px 28px rgba(88, 68, 48, 0.05);
+  --shadow-pop: 0 8px 24px rgba(108, 92, 231, 0.12), 0 2px 6px rgba(27, 30, 36, 0.05);
+
+  --font-cursive: 'Dancing Script', Georgia, cursive;
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg-canvas);
+  background-image:
+    radial-gradient(ellipse 680px 460px at 5% 4%, rgba(255, 240, 184, 0.72), transparent 64%),
+    radial-gradient(ellipse 620px 440px at 95% 8%, rgba(234, 228, 255, 0.75), transparent 64%),
+    radial-gradient(ellipse 640px 480px at 88% 90%, rgba(255, 227, 216, 0.68), transparent 64%),
+    radial-gradient(ellipse 560px 400px at 10% 88%, rgba(255, 241, 198, 0.55), transparent 64%);
+  background-attachment: fixed;
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--wisteria-bg);
+  color: var(--ink-primary);
+}

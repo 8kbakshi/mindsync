@@ -1,0 +1,108 @@
+/* Kawaii scrapbook theme: overrides only, loaded after App.css */
+:root{
+ --bg-canvas:#FFF0F6;--bg-surface:#FFFDFE;--bg-subtle:#FFE4EF;--bg-hover:#FFD6E7;
+ --ink-primary:#43285A;--ink-secondary:#735A89;--ink-muted:#9C86AE;
+ --border-subtle:#EBCBE4;--border-strong:#D6A8D0;
+ --matcha-bg:#DDF6E4;--matcha-ink:#286B4C;--matcha-solid:#3E9B73;--matcha-solid-hover:#32835F;
+ --wisteria-bg:#EBE2FF;--wisteria-ink:#5B3FA6;--wisteria-solid:#8A68D8;--wisteria-solid-hover:#7552C4;
+ --tangerine-bg:#FFE5D9;--tangerine-solid:#F28772;
+ --berry-bg:#FFDCEB;--berry-ink:#A92E68;--berry-solid:#E4609B;
+ --shadow-card:0 5px 0 #EBCBE4;--shadow-pop:0 8px 0 #D9BDF0;
+ --font-cursive:'Gaegu',cursive;--font-serif:'Fredoka',sans-serif;--font-sans:'Nunito',sans-serif;
+ --radius-sm:16px;--radius-md:24px;--radius-lg:32px;
+}
+html,body{background:#FFF0F6;background-image:linear-gradient(90deg,#f7a8cc1c 50%,#0000 50%),linear-gradient(#f7a8cc1c 50%,#0000 50%);background-size:44px 44px;font-weight:500}
+.ms-topbar{background:#fffafcd9;border-bottom:3px dashed var(--border-subtle)}
+.ms-scroll-progress{height:5px;background:linear-gradient(90deg,#F59AC2,#B79BEF,#8FD3C1)}
+.ms-cursive-title{background:none;color:#A8478F;font-size:36px}
+.ms-nav,.ms-sync-pill{background:#fff;border:2px solid var(--border-subtle)}
+.ms-nav-link.is-active{background:#FFD3E6;color:#8E2A62;box-shadow:0 3px 0 #EE9FC4}
+.ms-card,.ms-hero-card,.ms-metric-card,.ms-story-card,.ms-habit-item,.ms-note-card,.ms-timer-card,.ms-breath-card,.ms-pin-tile,.ms-bento-link,.ms-closing-banner{border:2px solid var(--border-strong);border-radius:var(--radius-md);box-shadow:var(--shadow-card);transition:box-shadow .2s,border-color .2s,background-color .2s}
+.ms-card:hover,.ms-habit-item:hover,.ms-note-card:hover,.ms-pin-tile:hover,.ms-story-card:hover,.ms-bento-link:hover{border-color:#C78BD0;box-shadow:var(--shadow-pop)}
+/* washi tape on the big cards */
+.ms-card,.ms-hero-card,.ms-timer-card{position:relative}
+.ms-card::before,.ms-hero-card::before,.ms-timer-card::before{content:'';position:absolute;top:-10px;left:28px;width:74px;height:19px;rotate:-4deg;background:repeating-linear-gradient(45deg,#f9b7d4cc 0 7px,#fbd3e5cc 7px 14px);pointer-events:none}
+.ms-landing-h1,.ms-page-title{color:#5A2E73;letter-spacing:0}
+.ms-landing-h1 em{font-style:normal;color:#D4548F}
+.ms-landing-badge{background:#fff;border:2px dashed #D6A8D0;color:#8E2A62}
+.ms-btn-sage,.ms-btn-lavender,.ms-btn-soft{border-radius:999px;font-family:var(--font-serif);border:2px solid #43285A;box-shadow:0 4px 0 #43285A;transition:box-shadow .12s,translate .12s}
+.ms-btn-sage{background:#FF9FC6;color:#43285A}.ms-btn-sage:hover:not(:disabled){background:#FFB3D2}
+.ms-btn-lavender{background:#CDB8FF;color:#43285A}.ms-btn-lavender:hover:not(:disabled){background:#DBCBFF}
+.ms-btn-soft{background:#fff}
+.ms-btn-sage:active,.ms-btn-lavender:active,.ms-btn-soft:active{translate:0 4px;box-shadow:0 0 0 #43285A}
+.ms-input,.ms-select,.ms-textarea{border:2px solid var(--border-subtle);border-radius:18px;background:#fff}
+.ms-input:focus,.ms-select:focus,.ms-textarea:focus{border-color:#C77DD0;box-shadow:0 0 0 4px #EBCBFF80}
+.ms-chip{border-width:2px}.ms-check{border-radius:50%;border-width:2px}
+.ms-toast{border-radius:999px;border:2px solid #43285A;box-shadow:0 4px 0 #43285A}
+.ms-empty::before{content:'(｡•ᴗ•｡)';display:block;font-size:26px;color:#B265A8;margin-bottom:6px}
+a:focus-visible,button:focus-visible{outline:3px solid #8A68D8;outline-offset:3px}
+.kw-sky{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.kw-pet{position:fixed;right:14px;bottom:14px;z-index:40;width:130px;height:130px;padding:0;border:0;background:none;cursor:pointer;touch-action:manipulation}
+.kw-pet canvas{display:block}
+.kw-say{position:fixed;right:24px;bottom:140px;z-index:40;max-width:200px;padding:8px 14px;background:#fff;border:2px solid #43285A;border-radius:18px 18px 4px 18px;font:700 17px 'Gaegu',cursive;pointer-events:none}
+.kw-bit{position:fixed;z-index:60;pointer-events:none;font-size:20px;left:0;top:0}
+.ms-footer{padding-bottom:150px}
+@media(max-width:640px){.kw-pet{width:88px;height:88px;right:4px;bottom:4px}.kw-say{bottom:98px;right:10px}}
+body{background:none}
+
+/* v3: butter-yellow scrapbook */
+:root{
+ --bg-canvas:#FFF8DC;--bg-surface:#FFFDF4;--bg-subtle:#FFF2C4;--bg-hover:#FFE99E;
+ --ink-primary:#4B3424;--ink-secondary:#705641;--ink-muted:#9A836C;
+ --border-subtle:#EEDC9C;--border-strong:#8B6A45;
+ --matcha-bg:#FFF0B8;--matcha-ink:#7A5600;--matcha-solid:#D9940B;--matcha-solid-hover:#B87D00;
+ --shadow-card:0 2px 0 #8b6a4526,0 14px 30px -12px #8b6a4559;--shadow-pop:0 3px 0 #8b6a4533,0 22px 38px -14px #8b6a4573;
+ --font-serif:'Young Serif',serif;--font-sans:'Nunito',sans-serif;
+}
+html{background:#FFF6CF linear-gradient(90deg,#f5cf4d30 50%,#0000 50%);background-size:56px 56px}
+html::after{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(#f5cf4d26 50%,#0000 50%);background-size:56px 56px}
+.ms-topbar{background:#FFFCEBe8;border-bottom:2px dashed #C9A45C}
+.ms-scroll-progress{background:linear-gradient(90deg,#FFD84D,#F5A93B,#9CCBEA)}
+.ms-cursive-title{color:#8A5A12}
+.ms-nav,.ms-sync-pill{border-color:#8B6A45}
+.ms-nav-link.is-active{background:#FFE47A;color:#4B3424;box-shadow:0 3px 0 #C9960C}
+.ms-card,.ms-hero-card,.ms-metric-card,.ms-story-card,.ms-habit-item,.ms-note-card,.ms-timer-card,.ms-breath-card,.ms-pin-tile,.ms-bento-link,.ms-closing-banner{border-width:1.5px}
+.ms-card::before,.ms-hero-card::before,.ms-timer-card::before{background:repeating-linear-gradient(90deg,#ffe27acc 0 9px,#fff0b0cc 9px 18px)}
+.ms-landing-h1,.ms-page-title{color:#4B3424}
+.ms-landing-h1 em{color:#4B3424;background:linear-gradient(#0000 60%,#FFDF57 0)}
+.ms-landing-badge{background:#fff;border-color:#C9960C;color:#7A5600}
+.ms-btn-sage{background:#FFD84D}.ms-btn-sage:hover:not(:disabled){background:#FFE27A}
+.ms-btn-lavender{background:#FFC978}.ms-btn-lavender:hover:not(:disabled){background:#FFD799}
+.ms-btn-sage,.ms-btn-lavender,.ms-btn-soft{border-color:#4B3424;box-shadow:0 4px 0 #4B3424}
+.ms-input:focus,.ms-select:focus,.ms-textarea:focus{border-color:#C9960C;box-shadow:0 0 0 4px #FFE89A}
+.ms-empty::before{color:#A87B14}
+a:focus-visible,button:focus-visible{outline-color:#A87B14}
+.ms-pin-tile{border-radius:6px;rotate:-1.4deg;border:8px solid #fffef8;border-bottom-width:22px}
+.ms-pin-tile:nth-child(even){rotate:1.6deg}.ms-pin-tile:hover{rotate:0deg}
+.ms-pin-tile.is-berry,.ms-pin-tile.is-matcha{background:#FFF0B8}
+/* page header strip */
+.kw-decor{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.kw-date{width:62px;text-align:center;background:#fffef8;border-radius:12px;overflow:hidden;box-shadow:var(--shadow-card);rotate:-4deg}
+.kw-date span{display:block;background:#F5B82E;font-weight:700;font-size:13px;padding:2px}
+.kw-date b{font:26px var(--font-serif)}
+.kw-decor p{margin:0;font:700 30px 'Gaegu',cursive;color:#8A5A12}
+.kw-stickers{display:flex;gap:10px;margin-left:auto}
+.kw-stickers span{font-size:28px;line-height:1;padding:9px;background:#fffef8;border-radius:50%;box-shadow:var(--shadow-card);animation:kwbob 3s ease-in-out infinite}
+.kw-stickers span:nth-child(even){animation-delay:-1.5s}
+@keyframes kwbob{0%,100%{translate:0 0;rotate:-6deg}50%{translate:0 -6px;rotate:6deg}}
+/* today: planner page + sticky notes */
+.pg-today .ms-metric-card{border:0;border-radius:4px 4px 22px 4px;background:#FFEB85;rotate:-1.5deg}
+.pg-today .ms-metric-card:nth-child(even){background:#FFD9A0;rotate:1.5deg}
+.pg-today .ms-hero-card{background:#FFFDF4 radial-gradient(#d9b85a55 1.3px,#0000 1.8px) 0 0/18px 18px}
+.pg-today .ms-card-title::before{content:'🗒️ '}
+/* habits: sticker chart rows */
+.pg-habits .ms-habit-item{border-style:dashed;border-radius:999px 26px 26px 999px}
+.pg-habits .ms-check.is-checked{box-shadow:0 0 0 5px #FFE47A}
+/* notes: diary */
+.pg-notes form.ms-card,.ms-note-card{background:#FFFDF2;border:0;border-left:14px solid #A9713D;border-radius:6px 20px 20px 6px}
+.pg-notes form.ms-card{padding-left:58px;background:linear-gradient(90deg,#0000 42px,#E8A08A 42px 44px,#0000 44px),#FFFDF2}
+.pg-notes form.ms-card::after{content:'';position:absolute;left:-19px;top:18px;bottom:18px;width:26px;background:radial-gradient(ellipse 13px 5px,#6d5a48 70%,#0000 75%) 0 0/26px 28px}
+.ms-note-body,.pg-notes .ms-textarea{font:400 21px/32px 'Gaegu',cursive;background:repeating-linear-gradient(#0000 0 31px,#E5CF8C 31px 32px)}
+.pg-notes .ms-textarea{border:0;border-radius:0;padding:0 6px;min-height:224px;background-attachment:local}
+.pg-notes .ms-input,.ms-note-title{font-family:'Gaegu',cursive;font-size:23px;font-weight:700}
+.pg-notes form .ms-input{border:0;border-bottom:2px dashed #C9A45C;border-radius:0;background:none}
+.ms-note-card{position:relative}
+.ms-note-card::after{content:'🔖';position:absolute;top:-9px;right:18px;font-size:22px}
+/* progress: graph paper album */
+.pg-progress .ms-card{background:#FFFDF4 linear-gradient(90deg,#e9d58a55 1px,#0000 1px) 0 0/22px 22px}
+@media(max-width:640px){.kw-stickers{margin-left:0;gap:6px}.kw-stickers span{font-size:20px;padding:7px}.pg-notes form.ms-card{padding-left:52px}}
